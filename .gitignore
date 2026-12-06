@@ -1,4 +1,4 @@
-﻿# Environment & Config
+# Environment & Config
 .env
 .env.*
 !.env.example
@@ -75,3 +75,9 @@ Desktop.ini
 scratch/
 *.log
 tmp/
+
+# Extra Hygiene (Secrets, Caches & OS)
+*.pem
+*.key
+*.p12
+*.pfx

@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gupkagrop/quete/actions"><img src="https://img.shields.io/badge/CI%2FCD-Passing-00FF41?style=for-the-badge&logo=githubactions&logoColor=black" alt="CI/CD Status" /></a>
+  <a href="https://github.com/Gupkagrop/GupkaQuete/actions"><img src="https://img.shields.io/badge/CI%2FCD-Passing-00FF41?style=for-the-badge&logo=githubactions&logoColor=black" alt="CI/CD Status" /></a>
   <a href="docs/ROADMAP.md"><img src="https://img.shields.io/badge/Roadmap-Sprint%202%20Done-FF00FF?style=for-the-badge&logo=target&logoColor=white" alt="Sprint Progress" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial-FF5722?style=for-the-badge&logo=shield&logoColor=white" alt="License: Noncommercial" /></a>
 </p>
